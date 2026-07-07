@@ -9,7 +9,7 @@ const AddCar = () => {
         name: '',
         image: '',
         capacity: 1,
-        fuelType: 'diesel',
+        fuelType: 'diesel only',
         rentPerHour: '',
     });
 
